@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Element Scheduler",
+  "version": "0.1.0",
+  "description": "Select an element on a webpage and schedule a DOM event.",
+  "action": { "default_title": "Element Scheduler", "default_popup": "index.html" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["activeTab", "scripting", "storage", "alarms"],
+  "host_permissions": []
+}
